@@ -9,5 +9,8 @@ wheels/
 # Virtual environments
 .venv
 
+# vim temp (swp) files
+*.swp
+
 # App files
 game_state.jsonl
